@@ -1,0 +1,10 @@
+# 个人环境数据，不提交
+env-profile.json
+config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

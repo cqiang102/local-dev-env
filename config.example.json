@@ -1,0 +1,51 @@
+{
+  "_说明": "手动补充 scan.py 无法自动检测的工具/版本。不需要的字段直接删掉。scan.py 不会覆盖此文件。复制为 config.json 后修改。",
+
+  "java": {
+    "java": [],
+    "versionManagers": {}
+  },
+
+  "python": {
+    "python": [],
+    "versionManagers": {}
+  },
+
+  "node": {
+    "node": [],
+    "versionManagers": {}
+  },
+
+  "flutter": {
+    "flutter": [],
+    "versionManagers": {}
+  },
+
+  "go": {
+    "go": [],
+    "versionManagers": {}
+  },
+
+  "rust": {
+    "rust": []
+  },
+
+  "customTools": {
+    "maven": {
+      "category": "build",
+      "versions": [
+        { "version": "3.9.6", "path": "/opt/apache-maven-3.9.6" }
+      ],
+      "switchCmd": "export PATH=/opt/apache-maven-<version>/bin:$PATH"
+    },
+    "tomcat": {
+      "category": "server",
+      "versions": [
+        { "version": "9.0.109", "path": "/opt/apache-tomcat-9.0.109" }
+      ],
+      "switchCmd": "export CATALINA_HOME=/opt/apache-tomcat-9.0.109",
+      "startCmd": "$CATALINA_HOME/bin/startup.sh",
+      "stopCmd": "$CATALINA_HOME/bin/shutdown.sh"
+    }
+  }
+}
